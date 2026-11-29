@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:50:20.303Z",
+  "updated_at": "2026-11-29T13:09:07.229Z",
   "total_free_models": 14,
   "sources": [
     "openrouter.ai/api/v1/models",
@@ -48,7 +48,7 @@
       "source": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
       "created": 1794333533,
       "kind": "chat",
-      "zo_score": 56,
+      "zo_score": 60,
       "health": "ok"
     },
     {
@@ -75,28 +75,6 @@
       "health": "ok"
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "Particle ai",
-      "context_window": 1048576,
-      "max_output": 943718,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/particle-ai/particle-1:free",
-      "created": 1793207893,
-      "kind": "chat",
-      "zo_score": 27,
-      "health": "sick"
-    },
-    {
       "id": "recursive/flint-v1.0:free",
       "name": "Recursive: Flint (free)",
       "provider": "Recursive",
@@ -115,7 +93,29 @@
       "created": 1792622765,
       "kind": "chat",
       "zo_score": 0,
-      "health": "ok"
+      "health": "sick"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "Particle ai",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/particle-ai/particle-1:free",
+      "created": 1793207893,
+      "kind": "chat",
+      "zo_score": null,
+      "health": null
     },
     {
       "id": "google/lyria-3-pro-preview",
