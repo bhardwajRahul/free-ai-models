@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T15:07:22.828Z",
+  "updated_at": "2026-12-01T22:25:25.804Z",
   "total_free_models": 14,
   "sources": [
     "openrouter.ai/api/v1/models",
@@ -31,27 +31,6 @@
       "health": "ok"
     },
     {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "provider": "Baidu",
-      "context_window": 1024000,
-      "max_output": 921600,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
-      "created": 1794333533,
-      "kind": "chat",
-      "zo_score": 60,
-      "health": "ok"
-    },
-    {
       "id": "google/gemma-4-31b-it:free",
       "name": "Google: Gemma 4 31B (free)",
       "provider": "Google",
@@ -71,18 +50,17 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "kind": "chat",
-      "zo_score": 42,
+      "zo_score": 79,
       "health": "ok"
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "Particle ai",
-      "context_window": 1048576,
-      "max_output": 943718,
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "provider": "Baidu",
+      "context_window": 1024000,
+      "max_output": 921600,
       "modalities": [
-        "text",
-        "image"
+        "text"
       ],
       "output_modalities": [
         "text"
@@ -90,10 +68,10 @@
       "rate_limit": "20 RPM · 50 RPD",
       "expires": null,
       "notes": "",
-      "source": "https://openrouter.ai/particle-ai/particle-1:free",
-      "created": 1793207893,
+      "source": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+      "created": 1794333533,
       "kind": "chat",
-      "zo_score": 27,
+      "zo_score": 63,
       "health": "ok"
     },
     {
@@ -114,7 +92,7 @@
       "source": "https://openrouter.ai/recursive/flint-v1.0:free",
       "created": 1792622765,
       "kind": "chat",
-      "zo_score": 2,
+      "zo_score": 0,
       "health": "ok"
     },
     {
@@ -162,6 +140,27 @@
       "source": "https://openrouter.ai/google/lyria-3-clip-preview",
       "created": 1774907255,
       "kind": "other",
+      "zo_score": null,
+      "health": null
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "provider": "Scaledown",
+      "context_window": 1000000,
+      "max_output": 900000,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/scaledown/toolcall:free",
+      "created": 1796133865,
+      "kind": "chat",
       "zo_score": null,
       "health": null
     },
