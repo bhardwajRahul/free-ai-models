@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T05:04:19.293Z",
-  "total_free_models": 16,
+  "updated_at": "2026-12-05T13:09:25.226Z",
+  "total_free_models": 17,
   "sources": [
     "openrouter.ai/api/v1/models",
     "text.pollinations.ai/models",
@@ -26,7 +26,7 @@
       "created": 1794333533,
       "kind": "chat",
       "zo_score": 100,
-      "health": "ok"
+      "health": "sick"
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -48,30 +48,8 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "kind": "chat",
-      "zo_score": 57,
+      "zo_score": 54,
       "health": "sick"
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "Particle ai",
-      "context_window": 1048576,
-      "max_output": 943718,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/particle-ai/particle-1:free",
-      "created": 1793207893,
-      "kind": "chat",
-      "zo_score": 35,
-      "health": "ok"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -93,7 +71,7 @@
       "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
       "created": 1775227989,
       "kind": "chat",
-      "zo_score": 35,
+      "zo_score": 43,
       "health": "sick"
     },
     {
@@ -114,7 +92,7 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "zo_score": 22,
+      "zo_score": 32,
       "health": "sick"
     },
     {
@@ -158,6 +136,53 @@
       "kind": "chat",
       "zo_score": 0,
       "health": "ok"
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "provider": "Stealth",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/stealth/tinsel-alpha",
+      "created": 1796352012,
+      "kind": "chat",
+      "zo_score": null,
+      "health": null
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "Particle ai",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/particle-ai/particle-1:free",
+      "created": 1793207893,
+      "kind": "chat",
+      "zo_score": null,
+      "health": null
     },
     {
       "id": "google/lyria-3-pro-preview",
