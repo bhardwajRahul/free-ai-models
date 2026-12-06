@@ -62,18 +62,18 @@ Cada modelo incluye:
 ## Modelos gratis (actualizados a diario)
 
 <!-- TABLE_START -->
-> Última actualización: **Sat, 05 Dec 2026 13:09:25 UTC** · 15 modelos de chat · ordenados por puntuación [ZeroOptimize](https://www.zerolimitai.com/leaderboard) y después por contexto · los límites son del proveedor, por cuenta
+> Última actualización: **Sun, 06 Dec 2026 13:08:40 UTC** · 15 modelos de chat · ordenados por puntuación [ZeroOptimize](https://www.zerolimitai.com/leaderboard) y después por contexto · los límites son del proveedor, por cuenta
 
 | # | Modelo | Proveedor | Contexto | Salida máx. | Modalidades | Límite de uso | Puntuación | Hoy | Fuente |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | **Baidu: ERNIE-5.5-Flash-Preview (free)** | Baidu | 1M | 922K | 💬 text | 20 RPM · 50 RPD | 100 | ⚠️ degradado | [enlace](https://openrouter.ai/baidu/ernie-5.5-flash-preview:free) |
-| 2 | **Google: Gemma 4 31B (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 54 | ⚠️ degradado | [enlace](https://openrouter.ai/google/gemma-4-31b-it:free) |
-| 3 | **Google: Gemma 4 26B A4B  (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 43 | ⚠️ degradado | [enlace](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
-| 4 | **ScaleDown: Toolcall (free)** | Scaledown | 1M | 900K | 💬 text | 20 RPM · 50 RPD | 32 | ⚠️ degradado | [enlace](https://openrouter.ai/scaledown/toolcall:free) |
-| 5 | **Recursive: Flint Latest (free)** | ~recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 0 | ✅ activo | [enlace](https://openrouter.ai/~recursive/flint-latest:free) |
-| 6 | **Recursive: Flint 1.1 (free)** | Recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 0 | ✅ activo | [enlace](https://openrouter.ai/recursive/flint-v1.1:free) |
-| 7 | **Tinsel Alpha** | Stealth | 1M | 944K | 💬 text, 🖼️ vision, video, 📄 files, audio | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/stealth/tinsel-alpha) |
-| 8 | **Particle AI: Particle-1 (free)** | Particle ai | 1M | 944K | 💬 text, 🖼️ vision | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/particle-ai/particle-1:free) |
+| 1 | **Baidu: ERNIE-5.5-Flash-Preview (free)** | Baidu | 1M | 922K | 💬 text | 20 RPM · 50 RPD | 100 | ✅ activo | [enlace](https://openrouter.ai/baidu/ernie-5.5-flash-preview:free) |
+| 2 | **Google: Gemma 4 26B A4B  (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 76 | ✅ activo | [enlace](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
+| 3 | **Google: Gemma 4 31B (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 57 | ✅ activo | [enlace](https://openrouter.ai/google/gemma-4-31b-it:free) |
+| 4 | **Particle AI: Particle-1 (free)** | Particle ai | 1M | 944K | 💬 text, 🖼️ vision | 20 RPM · 50 RPD | 35 | ⚠️ degradado | [enlace](https://openrouter.ai/particle-ai/particle-1:free) |
+| 5 | **ScaleDown: Toolcall (free)** | Scaledown | 1M | 900K | 💬 text | 20 RPM · 50 RPD | 32 | ⚠️ degradado | [enlace](https://openrouter.ai/scaledown/toolcall:free) |
+| 6 | **Recursive: Flint Latest (free)** | ~recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 0 | ✅ activo | [enlace](https://openrouter.ai/~recursive/flint-latest:free) |
+| 7 | **Recursive: Flint 1.1 (free)** | Recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 0 | ✅ activo | [enlace](https://openrouter.ai/recursive/flint-v1.1:free) |
+| 8 | **Tinsel Alpha** | Stealth | 1M | 944K | 💬 text, 🖼️ vision, video, 📄 files, audio | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/stealth/tinsel-alpha) |
 | 9 | **NVIDIA: Nemotron 3.5 Super VL (free)** | Nvidia | 1M | 131K | 💬 text, 🖼️ vision, video | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) |
 | 10 | **NVIDIA: Nemotron 3.5 Lightning (free)** | Nvidia | 1M | 66K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) |
 | 11 | **NVIDIA: Nemotron 3 Ultra (free)** | Nvidia | 1M | 66K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) |
