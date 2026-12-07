@@ -1,33 +1,12 @@
 {
-  "updated_at": "2026-12-06T13:08:40.980Z",
-  "total_free_models": 17,
+  "updated_at": "2026-12-07T14:57:24.975Z",
+  "total_free_models": 16,
   "sources": [
     "openrouter.ai/api/v1/models",
     "text.pollinations.ai/models",
     "zerolimitai.com/api/models/free-top"
   ],
   "models": [
-    {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "provider": "Baidu",
-      "context_window": 1024000,
-      "max_output": 921600,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
-      "created": 1794333533,
-      "kind": "chat",
-      "zo_score": 100,
-      "health": "ok"
-    },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
       "name": "Google: Gemma 4 26B A4B  (free)",
@@ -48,7 +27,28 @@
       "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
       "created": 1775227989,
       "kind": "chat",
-      "zo_score": 76,
+      "zo_score": 67,
+      "health": "ok"
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "provider": "Recursive",
+      "context_window": 262144,
+      "max_output": 235929,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "created": 1796248465,
+      "kind": "chat",
+      "zo_score": 53,
       "health": "ok"
     },
     {
@@ -71,30 +71,8 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "kind": "chat",
-      "zo_score": 57,
+      "zo_score": 47,
       "health": "ok"
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "Particle ai",
-      "context_window": 1048576,
-      "max_output": 943718,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/particle-ai/particle-1:free",
-      "created": 1793207893,
-      "kind": "chat",
-      "zo_score": 35,
-      "health": "sick"
     },
     {
       "id": "scaledown/toolcall:free",
@@ -114,7 +92,7 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "zo_score": 32,
+      "zo_score": 33,
       "health": "sick"
     },
     {
@@ -134,27 +112,6 @@
       "notes": "",
       "source": "https://openrouter.ai/~recursive/flint-latest:free",
       "created": 1796252847,
-      "kind": "chat",
-      "zo_score": 0,
-      "health": "ok"
-    },
-    {
-      "id": "recursive/flint-v1.1:free",
-      "name": "Recursive: Flint 1.1 (free)",
-      "provider": "Recursive",
-      "context_window": 262144,
-      "max_output": 235929,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/recursive/flint-v1.1:free",
-      "created": 1796248465,
       "kind": "chat",
       "zo_score": 0,
       "health": "ok"
@@ -180,6 +137,28 @@
       "notes": "",
       "source": "https://openrouter.ai/stealth/tinsel-alpha",
       "created": 1796352012,
+      "kind": "chat",
+      "zo_score": null,
+      "health": null
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "Particle ai",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/particle-ai/particle-1:free",
+      "created": 1793207893,
       "kind": "chat",
       "zo_score": null,
       "health": null
