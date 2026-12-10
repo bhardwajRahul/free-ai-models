@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T17:46:07.977Z",
-  "total_free_models": 16,
+  "updated_at": "2026-12-10T19:26:26.952Z",
+  "total_free_models": 15,
   "sources": [
     "openrouter.ai/api/v1/models",
     "text.pollinations.ai/models",
@@ -27,7 +27,7 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "kind": "chat",
-      "zo_score": 53,
+      "zo_score": 68,
       "health": "ok"
     },
     {
@@ -50,7 +50,7 @@
       "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
       "created": 1775227989,
       "kind": "chat",
-      "zo_score": 47,
+      "zo_score": 65,
       "health": "ok"
     },
     {
@@ -71,8 +71,8 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "zo_score": 32,
-      "health": "ok"
+      "zo_score": 39,
+      "health": "sick"
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -137,28 +137,6 @@
       "notes": "",
       "source": "https://openrouter.ai/meta/muse-ember-1.1:free",
       "created": 1796741635,
-      "kind": "chat",
-      "zo_score": null,
-      "health": null
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "Particle ai",
-      "context_window": 1048576,
-      "max_output": 943718,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/particle-ai/particle-1:free",
-      "created": 1793207893,
       "kind": "chat",
       "zo_score": null,
       "health": null
