@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:26:26.952Z",
+  "updated_at": "2026-12-11T20:39:11.773Z",
   "total_free_models": 15,
   "sources": [
     "openrouter.ai/api/v1/models",
@@ -27,7 +27,7 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "kind": "chat",
-      "zo_score": 68,
+      "zo_score": 58,
       "health": "ok"
     },
     {
@@ -50,7 +50,7 @@
       "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
       "created": 1775227989,
       "kind": "chat",
-      "zo_score": 65,
+      "zo_score": 56,
       "health": "ok"
     },
     {
@@ -71,7 +71,7 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "zo_score": 39,
+      "zo_score": 28,
       "health": "sick"
     },
     {
