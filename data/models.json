@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:39:11.773Z",
+  "updated_at": "2026-12-12T19:26:13.915Z",
   "total_free_models": 15,
   "sources": [
     "openrouter.ai/api/v1/models",
@@ -27,8 +27,8 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "kind": "chat",
-      "zo_score": 58,
-      "health": "ok"
+      "zo_score": 55,
+      "health": "sick"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -50,8 +50,8 @@
       "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
       "created": 1775227989,
       "kind": "chat",
-      "zo_score": 56,
-      "health": "ok"
+      "zo_score": 53,
+      "health": "sick"
     },
     {
       "id": "scaledown/toolcall:free",
@@ -71,7 +71,28 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "zo_score": 28,
+      "zo_score": 32,
+      "health": "sick"
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "provider": "Recursive",
+      "context_window": 262144,
+      "max_output": 235929,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "created": 1796248465,
+      "kind": "chat",
+      "zo_score": 21,
       "health": "sick"
     },
     {
@@ -93,28 +114,7 @@
       "created": 1796252847,
       "kind": "chat",
       "zo_score": 0,
-      "health": "ok"
-    },
-    {
-      "id": "recursive/flint-v1.1:free",
-      "name": "Recursive: Flint 1.1 (free)",
-      "provider": "Recursive",
-      "context_window": 262144,
-      "max_output": 235929,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/recursive/flint-v1.1:free",
-      "created": 1796248465,
-      "kind": "chat",
-      "zo_score": 0,
-      "health": "ok"
+      "health": "sick"
     },
     {
       "id": "meta/muse-ember-1.1:free",
