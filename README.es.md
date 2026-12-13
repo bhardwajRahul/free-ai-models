@@ -62,14 +62,14 @@ Cada modelo incluye:
 ## Modelos gratis (actualizados a diario)
 
 <!-- TABLE_START -->
-> Última actualización: **Sat, 12 Dec 2026 19:26:13 UTC** · 13 modelos de chat · ordenados por puntuación [ZeroOptimize](https://www.zerolimitai.com/leaderboard) y después por contexto · los límites son del proveedor, por cuenta
+> Última actualización: **Sun, 13 Dec 2026 18:56:53 UTC** · 13 modelos de chat · ordenados por puntuación [ZeroOptimize](https://www.zerolimitai.com/leaderboard) y después por contexto · los límites son del proveedor, por cuenta
 
 | # | Modelo | Proveedor | Contexto | Salida máx. | Modalidades | Límite de uso | Puntuación | Hoy | Fuente |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | **Google: Gemma 4 31B (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 55 | ⚠️ degradado | [enlace](https://openrouter.ai/google/gemma-4-31b-it:free) |
-| 2 | **Google: Gemma 4 26B A4B  (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 53 | ⚠️ degradado | [enlace](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
-| 3 | **ScaleDown: Toolcall (free)** | Scaledown | 1M | 900K | 💬 text | 20 RPM · 50 RPD | 32 | ⚠️ degradado | [enlace](https://openrouter.ai/scaledown/toolcall:free) |
-| 4 | **Recursive: Flint 1.1 (free)** | Recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 21 | ⚠️ degradado | [enlace](https://openrouter.ai/recursive/flint-v1.1:free) |
+| 1 | **Google: Gemma 4 26B A4B  (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 71 | ⚠️ degradado | [enlace](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
+| 2 | **Google: Gemma 4 31B (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 37 | ⚠️ degradado | [enlace](https://openrouter.ai/google/gemma-4-31b-it:free) |
+| 3 | **ScaleDown: Toolcall (free)** | Scaledown | 1M | 900K | 💬 text | 20 RPM · 50 RPD | 21 | ⚠️ degradado | [enlace](https://openrouter.ai/scaledown/toolcall:free) |
+| 4 | **Recursive: Flint 1.1 (free)** | Recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 11 | ⚠️ degradado | [enlace](https://openrouter.ai/recursive/flint-v1.1:free) |
 | 5 | **Recursive: Flint Latest (free)** | ~recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 0 | ⚠️ degradado | [enlace](https://openrouter.ai/~recursive/flint-latest:free) |
 | 6 | **Meta: Muse Ember 1.1 (free)** | Meta | 1M | 524K | 💬 text, 🖼️ vision, video, 📄 files, audio | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/meta/muse-ember-1.1:free) |
 | 7 | **NVIDIA: Nemotron 3.5 Super VL (free)** | Nvidia | 1M | 131K | 💬 text, 🖼️ vision, video | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) |
