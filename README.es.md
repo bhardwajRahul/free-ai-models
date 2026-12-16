@@ -62,15 +62,15 @@ Cada modelo incluye:
 ## Modelos gratis (actualizados a diario)
 
 <!-- TABLE_START -->
-> Última actualización: **Mon, 14 Dec 2026 20:37:57 UTC** · 15 modelos de chat · ordenados por puntuación [ZeroOptimize](https://www.zerolimitai.com/leaderboard) y después por contexto · los límites son del proveedor, por cuenta
+> Última actualización: **Wed, 16 Dec 2026 00:09:17 UTC** · 16 modelos de chat · ordenados por puntuación [ZeroOptimize](https://www.zerolimitai.com/leaderboard) y después por contexto · los límites son del proveedor, por cuenta
 
 | # | Modelo | Proveedor | Contexto | Salida máx. | Modalidades | Límite de uso | Puntuación | Hoy | Fuente |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | **Google: Gemma 4 26B A4B  (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 74 | ✅ activo | [enlace](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
-| 2 | **Google: Gemma 4 31B (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 55 | ✅ activo | [enlace](https://openrouter.ai/google/gemma-4-31b-it:free) |
-| 3 | **Recursive: Flint 1.1 (free)** | Recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 37 | ✅ activo | [enlace](https://openrouter.ai/recursive/flint-v1.1:free) |
-| 4 | **ScaleDown: Toolcall (free)** | Scaledown | 1M | 900K | 💬 text | 20 RPM · 50 RPD | 32 | ⚠️ degradado | [enlace](https://openrouter.ai/scaledown/toolcall:free) |
-| 5 | **Recursive: Flint Latest (free)** | ~recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 11 | ✅ activo | [enlace](https://openrouter.ai/~recursive/flint-latest:free) |
+| 1 | **Google: Gemma 4 26B A4B  (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 53 | ⚠️ degradado | [enlace](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
+| 2 | **Google: Gemma 4 31B (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 41 | ✅ activo | [enlace](https://openrouter.ai/google/gemma-4-31b-it:free) |
+| 3 | **Recursive: Flint 1.1 (free)** | Recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 35 | ✅ activo | [enlace](https://openrouter.ai/recursive/flint-v1.1:free) |
+| 4 | **ScaleDown: Toolcall (free)** | Scaledown | 1M | 900K | 💬 text | 20 RPM · 50 RPD | 29 | ⚠️ degradado | [enlace](https://openrouter.ai/scaledown/toolcall:free) |
+| 5 | **Recursive: Flint Latest (free)** | ~recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 0 | ✅ activo | [enlace](https://openrouter.ai/~recursive/flint-latest:free) |
 | 6 | **Meta: Muse Ember 1.1 (free)** | Meta | 1M | 524K | 💬 text, 🖼️ vision, video, 📄 files, audio | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/meta/muse-ember-1.1:free) |
 | 7 | **Z.ai: GLM Latest (free)** | ~z ai | 1M | 944K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/~z-ai/glm-latest:free) |
 | 8 | **Z.ai: GLM 5.3 (free)** | Z ai | 1M | 944K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/z-ai/glm-5.3:free) |
@@ -80,7 +80,8 @@ Cada modelo incluye:
 | 12 | **LiquidAI: LFM3-1.7B (free)** | Liquid | 262K | 8K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/liquid/lfm-3-1.7b:free) |
 | 13 | **NVIDIA: Nemotron 3 Nano Omni (free)** | Nvidia | 256K | 66K | 💬 text, audio, 🖼️ vision, video | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) |
 | 14 | **Free Models Router** | Openrouter | 200K | — | 💬 text, 🖼️ vision | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/openrouter/free) |
-| 15 | **GPT-6 Luna, no reasoning (Azure)** | Pollinations AI | — | — | 💬 text | anonymous tier (no key) | — | — | [enlace](https://pollinations.ai) |
+| 15 | **ScaleDown: Toolcall Fast (free)** | Scaledown | 100K | 90K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/scaledown/toolcall-fast:free) |
+| 16 | **GPT-6 Luna, no reasoning (Azure)** | Pollinations AI | — | — | 💬 text | anonymous tier (no key) | — | — | [enlace](https://pollinations.ai) |
 
 2 modelos gratuitos que no son de chat (generación de música, imagen o audio):
 

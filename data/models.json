@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T20:37:57.194Z",
-  "total_free_models": 17,
+  "updated_at": "2026-12-16T00:09:17.711Z",
+  "total_free_models": 18,
   "sources": [
     "openrouter.ai/api/v1/models",
     "text.pollinations.ai/models",
@@ -27,8 +27,8 @@
       "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
       "created": 1775227989,
       "kind": "chat",
-      "zo_score": 74,
-      "health": "ok"
+      "zo_score": 53,
+      "health": "sick"
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -50,7 +50,7 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "kind": "chat",
-      "zo_score": 55,
+      "zo_score": 41,
       "health": "ok"
     },
     {
@@ -71,7 +71,7 @@
       "source": "https://openrouter.ai/recursive/flint-v1.1:free",
       "created": 1796248465,
       "kind": "chat",
-      "zo_score": 37,
+      "zo_score": 35,
       "health": "ok"
     },
     {
@@ -92,7 +92,7 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "zo_score": 32,
+      "zo_score": 29,
       "health": "sick"
     },
     {
@@ -113,7 +113,7 @@
       "source": "https://openrouter.ai/~recursive/flint-latest:free",
       "created": 1796252847,
       "kind": "chat",
-      "zo_score": 11,
+      "zo_score": 0,
       "health": "ok"
     },
     {
@@ -359,6 +359,27 @@
       "notes": "",
       "source": "https://openrouter.ai/openrouter/free",
       "created": 1769917427,
+      "kind": "chat",
+      "zo_score": null,
+      "health": null
+    },
+    {
+      "id": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "provider": "Scaledown",
+      "context_window": 100000,
+      "max_output": 90000,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/scaledown/toolcall-fast:free",
+      "created": 1797356898,
       "kind": "chat",
       "zo_score": null,
       "health": null
