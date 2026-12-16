@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:09:17.711Z",
+  "updated_at": "2026-12-16T15:14:26.031Z",
   "total_free_models": 18,
   "sources": [
     "openrouter.ai/api/v1/models",
@@ -7,29 +7,6 @@
     "zerolimitai.com/api/models/free-top"
   ],
   "models": [
-    {
-      "id": "google/gemma-4-26b-a4b-it:free",
-      "name": "Google: Gemma 4 26B A4B  (free)",
-      "provider": "Google",
-      "context_window": 262144,
-      "max_output": 32768,
-      "modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
-      "created": 1775227989,
-      "kind": "chat",
-      "zo_score": 53,
-      "health": "sick"
-    },
     {
       "id": "google/gemma-4-31b-it:free",
       "name": "Google: Gemma 4 31B (free)",
@@ -50,17 +27,19 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "kind": "chat",
-      "zo_score": 41,
+      "zo_score": 45,
       "health": "ok"
     },
     {
-      "id": "recursive/flint-v1.1:free",
-      "name": "Recursive: Flint 1.1 (free)",
-      "provider": "Recursive",
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "name": "Google: Gemma 4 26B A4B  (free)",
+      "provider": "Google",
       "context_window": 262144,
-      "max_output": 235929,
+      "max_output": 32768,
       "modalities": [
-        "text"
+        "image",
+        "text",
+        "video"
       ],
       "output_modalities": [
         "text"
@@ -68,11 +47,11 @@
       "rate_limit": "20 RPM · 50 RPD",
       "expires": null,
       "notes": "",
-      "source": "https://openrouter.ai/recursive/flint-v1.1:free",
-      "created": 1796248465,
+      "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+      "created": 1775227989,
       "kind": "chat",
-      "zo_score": 35,
-      "health": "ok"
+      "zo_score": 42,
+      "health": "sick"
     },
     {
       "id": "scaledown/toolcall:free",
@@ -92,7 +71,7 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "zo_score": 29,
+      "zo_score": 16,
       "health": "sick"
     },
     {
@@ -114,20 +93,16 @@
       "created": 1796252847,
       "kind": "chat",
       "zo_score": 0,
-      "health": "ok"
+      "health": "sick"
     },
     {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "provider": "Meta",
-      "context_window": 1048576,
-      "max_output": 524288,
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "provider": "Recursive",
+      "context_window": 262144,
+      "max_output": 235929,
       "modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
+        "text"
       ],
       "output_modalities": [
         "text"
@@ -135,9 +110,32 @@
       "rate_limit": "20 RPM · 50 RPD",
       "expires": null,
       "notes": "",
-      "source": "https://openrouter.ai/meta/muse-ember-1.1:free",
-      "created": 1796741635,
+      "source": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "created": 1796248465,
       "kind": "chat",
+      "zo_score": 0,
+      "health": "sick"
+    },
+    {
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "provider": "Google",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "modalities": [
+        "text",
+        "audio"
+      ],
+      "output_modalities": [
+        "text",
+        "audio"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/google/lyria-4",
+      "created": 1797376078,
+      "kind": "other",
       "zo_score": null,
       "health": null
     },
