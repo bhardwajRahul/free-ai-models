@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:14:26.031Z",
+  "updated_at": "2026-12-17T10:52:16.138Z",
   "total_free_models": 18,
   "sources": [
     "openrouter.ai/api/v1/models",
@@ -7,29 +7,6 @@
     "zerolimitai.com/api/models/free-top"
   ],
   "models": [
-    {
-      "id": "google/gemma-4-31b-it:free",
-      "name": "Google: Gemma 4 31B (free)",
-      "provider": "Google",
-      "context_window": 262144,
-      "max_output": 32768,
-      "modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
-      "created": 1775148486,
-      "kind": "chat",
-      "zo_score": 45,
-      "health": "ok"
-    },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
       "name": "Google: Gemma 4 26B A4B  (free)",
@@ -50,8 +27,31 @@
       "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
       "created": 1775227989,
       "kind": "chat",
-      "zo_score": 42,
-      "health": "sick"
+      "zo_score": 59,
+      "health": "ok"
+    },
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "name": "Google: Gemma 4 31B (free)",
+      "provider": "Google",
+      "context_window": 262144,
+      "max_output": 32768,
+      "modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
+      "created": 1775148486,
+      "kind": "chat",
+      "zo_score": 41,
+      "health": "ok"
     },
     {
       "id": "scaledown/toolcall:free",
@@ -71,8 +71,8 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "zo_score": 16,
-      "health": "sick"
+      "zo_score": 15,
+      "health": "ok"
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -93,7 +93,7 @@
       "created": 1796252847,
       "kind": "chat",
       "zo_score": 0,
-      "health": "sick"
+      "health": "ok"
     },
     {
       "id": "recursive/flint-v1.1:free",
@@ -114,7 +114,7 @@
       "created": 1796248465,
       "kind": "chat",
       "zo_score": 0,
-      "health": "sick"
+      "health": "ok"
     },
     {
       "id": "google/lyria-4",
