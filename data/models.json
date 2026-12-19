@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T10:26:22.511Z",
-  "total_free_models": 18,
+  "updated_at": "2026-12-19T09:56:22.349Z",
+  "total_free_models": 19,
   "sources": [
     "openrouter.ai/api/v1/models",
     "text.pollinations.ai/models",
@@ -50,7 +50,7 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "kind": "chat",
-      "zo_score": 37,
+      "zo_score": 53,
       "health": "ok"
     },
     {
@@ -71,7 +71,7 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "zo_score": 13,
+      "zo_score": 30,
       "health": "sick"
     },
     {
@@ -92,7 +92,7 @@
       "source": "https://openrouter.ai/~recursive/flint-latest:free",
       "created": 1796252847,
       "kind": "chat",
-      "zo_score": 0,
+      "zo_score": 25,
       "health": "ok"
     },
     {
@@ -115,6 +115,27 @@
       "kind": "chat",
       "zo_score": 0,
       "health": "ok"
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "provider": "Prime intellect",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/prime-intellect/intellect-4:free",
+      "created": 1797646072,
+      "kind": "chat",
+      "zo_score": null,
+      "health": null
     },
     {
       "id": "google/lyria-4",
