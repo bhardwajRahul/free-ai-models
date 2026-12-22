@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:39:23.605Z",
+  "updated_at": "2026-12-22T11:15:50.771Z",
   "total_free_models": 19,
   "sources": [
     "openrouter.ai/api/v1/models",
@@ -27,8 +27,8 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "kind": "chat",
-      "zo_score": 68,
-      "health": "sick"
+      "zo_score": 45,
+      "health": "ok"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -50,7 +50,7 @@
       "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
       "created": 1775227989,
       "kind": "chat",
-      "zo_score": 65,
+      "zo_score": 42,
       "health": "ok"
     },
     {
@@ -75,6 +75,27 @@
       "health": "sick"
     },
     {
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "provider": "Recursive",
+      "context_window": 262144,
+      "max_output": 235929,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "created": 1796248465,
+      "kind": "chat",
+      "zo_score": 3,
+      "health": "sick"
+    },
+    {
       "id": "~recursive/flint-latest:free",
       "name": "Recursive: Flint Latest (free)",
       "provider": "~recursive",
@@ -94,27 +115,6 @@
       "kind": "chat",
       "zo_score": 0,
       "health": "sick"
-    },
-    {
-      "id": "recursive/flint-v1.1:free",
-      "name": "Recursive: Flint 1.1 (free)",
-      "provider": "Recursive",
-      "context_window": 262144,
-      "max_output": 235929,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/recursive/flint-v1.1:free",
-      "created": 1796248465,
-      "kind": "chat",
-      "zo_score": 0,
-      "health": "ok"
     },
     {
       "id": "prime-intellect/intellect-4:free",
