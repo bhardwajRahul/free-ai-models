@@ -62,26 +62,26 @@ Each model entry includes:
 ## Free models (auto-updated daily)
 
 <!-- TABLE_START -->
-> Last updated: **Tue, 22 Dec 2026 11:15:50 UTC** · 16 chat models · ranked by [ZeroOptimize](https://www.zerolimitai.com/leaderboard) score, then context window · rate limits are the provider's, per account[^or][^poll]
+> Last updated: **Wed, 23 Dec 2026 11:19:30 UTC** · 16 chat models · ranked by [ZeroOptimize](https://www.zerolimitai.com/leaderboard) score, then context window · rate limits are the provider's, per account[^or][^poll]
 
 | # | Model | Provider | Context | Max output | Modalities | Rate Limit | Score | Today | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | **Google: Gemma 4 31B (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 45 | ✅ up | [link](https://openrouter.ai/google/gemma-4-31b-it:free) |
-| 2 | **Google: Gemma 4 26B A4B  (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 42 | ✅ up | [link](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
-| 3 | **ScaleDown: Toolcall (free)** | Scaledown | 1M | 900K | 💬 text | 20 RPM · 50 RPD | 16 | ⚠️ degraded | [link](https://openrouter.ai/scaledown/toolcall:free) |
-| 4 | **Recursive: Flint 1.1 (free)** | Recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 3 | ⚠️ degraded | [link](https://openrouter.ai/recursive/flint-v1.1:free) |
+| 1 | **Recursive: Flint 1.1 (free)** | Recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 53 | ✅ up | [link](https://openrouter.ai/recursive/flint-v1.1:free) |
+| 2 | **Google: Gemma 4 26B A4B  (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 53 | ✅ up | [link](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
+| 3 | **Google: Gemma 4 31B (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 45 | ✅ up | [link](https://openrouter.ai/google/gemma-4-31b-it:free) |
+| 4 | **ScaleDown: Toolcall (free)** | Scaledown | 1M | 900K | 💬 text | 20 RPM · 50 RPD | 32 | ⚠️ degraded | [link](https://openrouter.ai/scaledown/toolcall:free) |
 | 5 | **Recursive: Flint Latest (free)** | ~recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 0 | ⚠️ degraded | [link](https://openrouter.ai/~recursive/flint-latest:free) |
 | 6 | **Prime Intellect: INTELLECT-4 (free)** | Prime intellect | 1M | 131K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/prime-intellect/intellect-4:free) |
-| 7 | **Z.ai: GLM Latest (free)** | ~z ai | 1M | 944K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/~z-ai/glm-latest:free) |
-| 8 | **Z.ai: GLM 5.3 (free)** | Z ai | 1M | 944K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/z-ai/glm-5.3:free) |
-| 9 | **NVIDIA: Nemotron 3.5 Super VL (free)** | Nvidia | 1M | 131K | 💬 text, 🖼️ vision, video | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) |
-| 10 | **NVIDIA: Nemotron 3.5 Lightning (free)** | Nvidia | 1M | 66K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) |
-| 11 | **NVIDIA: Nemotron 3 Ultra (free)** | Nvidia | 1M | 66K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) |
-| 12 | **LiquidAI: LFM3-1.7B (free)** | Liquid | 262K | 8K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/liquid/lfm-3-1.7b:free) |
-| 13 | **NVIDIA: Nemotron 3 Nano Omni (free)** | Nvidia | 256K | 66K | 💬 text, audio, 🖼️ vision, video | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) |
-| 14 | **Free Models Router** | Openrouter | 200K | — | 💬 text, 🖼️ vision | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/openrouter/free) |
-| 15 | **ScaleDown: Toolcall Fast (free)** | Scaledown | 100K | 90K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/scaledown/toolcall-fast:free) |
-| 16 | **GPT-6 Luna, no reasoning (Azure)** | Pollinations AI | — | — | 💬 text | anonymous tier (no key) | — | — | [link](https://pollinations.ai) |
+| 7 | **Particle AI: Particle-1 (free)** | Particle ai | 1M | 944K | 💬 text, 🖼️ vision | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/particle-ai/particle-1:free) |
+| 8 | **Z.ai: GLM Latest (free)** <br><sub>⏳ retiring 2027-01-07</sub> | ~z ai | 1M | 944K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/~z-ai/glm-latest:free) |
+| 9 | **Z.ai: GLM 5.3 (free)** <br><sub>⏳ retiring 2027-01-07</sub> | Z ai | 1M | 944K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/z-ai/glm-5.3:free) |
+| 10 | **NVIDIA: Nemotron 3.5 Super VL (free)** | Nvidia | 1M | 131K | 💬 text, 🖼️ vision, video | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) |
+| 11 | **NVIDIA: Nemotron 3.5 Lightning (free)** | Nvidia | 1M | 66K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) |
+| 12 | **NVIDIA: Nemotron 3 Ultra (free)** | Nvidia | 1M | 66K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) |
+| 13 | **LiquidAI: LFM3-1.7B (free)** | Liquid | 262K | 8K | 💬 text | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/liquid/lfm-3-1.7b:free) |
+| 14 | **NVIDIA: Nemotron 3 Nano Omni (free)** | Nvidia | 256K | 66K | 💬 text, audio, 🖼️ vision, video | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) |
+| 15 | **Free Models Router** | Openrouter | 200K | — | 💬 text, 🖼️ vision | 20 RPM · 50 RPD | — | — | [link](https://openrouter.ai/openrouter/free) |
+| 16 | **Nemotron 3.5 Lightning, no reasoning (Azure)** | Pollinations AI | — | — | 💬 text | anonymous tier (no key) | — | — | [link](https://pollinations.ai) |
 
 3 free models that are not chat models (music, image, audio generation):
 
