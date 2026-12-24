@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:19:30.835Z",
+  "updated_at": "2026-12-24T11:18:06.040Z",
   "total_free_models": 19,
   "sources": [
     "openrouter.ai/api/v1/models",
@@ -7,6 +7,29 @@
     "zerolimitai.com/api/models/free-top"
   ],
   "models": [
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "name": "Google: Gemma 4 31B (free)",
+      "provider": "Google",
+      "context_window": 262144,
+      "max_output": 32768,
+      "modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
+      "created": 1775148486,
+      "kind": "chat",
+      "zo_score": 55,
+      "health": "ok"
+    },
     {
       "id": "recursive/flint-v1.1:free",
       "name": "Recursive: Flint 1.1 (free)",
@@ -52,15 +75,14 @@
       "health": "ok"
     },
     {
-      "id": "google/gemma-4-31b-it:free",
-      "name": "Google: Gemma 4 31B (free)",
-      "provider": "Google",
-      "context_window": 262144,
-      "max_output": 32768,
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "Particle ai",
+      "context_window": 1048576,
+      "max_output": 943718,
       "modalities": [
-        "image",
         "text",
-        "video"
+        "image"
       ],
       "output_modalities": [
         "text"
@@ -68,11 +90,11 @@
       "rate_limit": "20 RPM · 50 RPD",
       "expires": null,
       "notes": "",
-      "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
-      "created": 1775148486,
+      "source": "https://openrouter.ai/particle-ai/particle-1:free",
+      "created": 1793207893,
       "kind": "chat",
-      "zo_score": 45,
-      "health": "ok"
+      "zo_score": 34,
+      "health": "sick"
     },
     {
       "id": "scaledown/toolcall:free",
@@ -114,7 +136,7 @@
       "created": 1796252847,
       "kind": "chat",
       "zo_score": 0,
-      "health": "sick"
+      "health": "ok"
     },
     {
       "id": "prime-intellect/intellect-4:free",
@@ -161,28 +183,6 @@
       "health": null
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "Particle ai",
-      "context_window": 1048576,
-      "max_output": 943718,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/particle-ai/particle-1:free",
-      "created": 1793207893,
-      "kind": "chat",
-      "zo_score": null,
-      "health": null
-    },
-    {
       "id": "~z-ai/glm-latest:free",
       "name": "Z.ai: GLM Latest (free)",
       "provider": "~z ai",
@@ -195,7 +195,7 @@
         "text"
       ],
       "rate_limit": "20 RPM · 50 RPD",
-      "expires": "2027-01-07",
+      "expires": null,
       "notes": "",
       "source": "https://openrouter.ai/~z-ai/glm-latest:free",
       "created": 1787151053,
@@ -216,7 +216,7 @@
         "text"
       ],
       "rate_limit": "20 RPM · 50 RPD",
-      "expires": "2027-01-07",
+      "expires": null,
       "notes": "",
       "source": "https://openrouter.ai/z-ai/glm-5.3:free",
       "created": 1787086655,
