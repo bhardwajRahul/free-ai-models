@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:42:04.566Z",
+  "updated_at": "2026-12-31T12:04:12.846Z",
   "total_free_models": 19,
   "sources": [
     "openrouter.ai/api/v1/models",
@@ -7,29 +7,6 @@
     "zerolimitai.com/api/models/free-top"
   ],
   "models": [
-    {
-      "id": "google/gemma-4-26b-a4b-it:free",
-      "name": "Google: Gemma 4 26B A4B  (free)",
-      "provider": "Google",
-      "context_window": 262144,
-      "max_output": 32768,
-      "modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
-      "created": 1775227989,
-      "kind": "chat",
-      "zo_score": 100,
-      "health": "sick"
-    },
     {
       "id": "google/gemma-4-31b-it:free",
       "name": "Google: Gemma 4 31B (free)",
@@ -50,18 +27,19 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "kind": "chat",
-      "zo_score": 85,
+      "zo_score": 68,
       "health": "ok"
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "Particle ai",
-      "context_window": 1048576,
-      "max_output": 943718,
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "name": "Google: Gemma 4 26B A4B  (free)",
+      "provider": "Google",
+      "context_window": 262144,
+      "max_output": 32768,
       "modalities": [
+        "image",
         "text",
-        "image"
+        "video"
       ],
       "output_modalities": [
         "text"
@@ -69,11 +47,11 @@
       "rate_limit": "20 RPM · 50 RPD",
       "expires": null,
       "notes": "",
-      "source": "https://openrouter.ai/particle-ai/particle-1:free",
-      "created": 1793207893,
+      "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+      "created": 1775227989,
       "kind": "chat",
-      "zo_score": 65,
-      "health": "sick"
+      "zo_score": 42,
+      "health": "ok"
     },
     {
       "id": "scaledown/toolcall:free",
@@ -93,7 +71,7 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "zo_score": 40,
+      "zo_score": 16,
       "health": "sick"
     },
     {
@@ -179,6 +157,28 @@
       "source": "https://openrouter.ai/google/lyria-4",
       "created": 1797376078,
       "kind": "other",
+      "zo_score": null,
+      "health": null
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "Particle ai",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/particle-ai/particle-1:free",
+      "created": 1793207893,
+      "kind": "chat",
       "zo_score": null,
       "health": null
     },
