@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:04:12.846Z",
+  "updated_at": "2027-01-01T12:27:26.603Z",
   "total_free_models": 19,
   "sources": [
     "openrouter.ai/api/v1/models",
@@ -8,15 +8,13 @@
   ],
   "models": [
     {
-      "id": "google/gemma-4-31b-it:free",
-      "name": "Google: Gemma 4 31B (free)",
-      "provider": "Google",
-      "context_window": 262144,
-      "max_output": 32768,
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "provider": "Z ai",
+      "context_window": 1048576,
+      "max_output": 943718,
       "modalities": [
-        "image",
-        "text",
-        "video"
+        "text"
       ],
       "output_modalities": [
         "text"
@@ -24,10 +22,10 @@
       "rate_limit": "20 RPM · 50 RPD",
       "expires": null,
       "notes": "",
-      "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
-      "created": 1775148486,
+      "source": "https://openrouter.ai/z-ai/glm-5.3:free",
+      "created": 1787086655,
       "kind": "chat",
-      "zo_score": 68,
+      "zo_score": 100,
       "health": "ok"
     },
     {
@@ -50,8 +48,74 @@
       "source": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
       "created": 1775227989,
       "kind": "chat",
-      "zo_score": 42,
+      "zo_score": 99,
       "health": "ok"
+    },
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "name": "Google: Gemma 4 31B (free)",
+      "provider": "Google",
+      "context_window": 262144,
+      "max_output": 32768,
+      "modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
+      "created": 1775148486,
+      "kind": "chat",
+      "zo_score": 75,
+      "health": "ok"
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "provider": "Prime intellect",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/prime-intellect/intellect-4:free",
+      "created": 1797646072,
+      "kind": "chat",
+      "zo_score": 46,
+      "health": "sick"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "Particle ai",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/particle-ai/particle-1:free",
+      "created": 1793207893,
+      "kind": "chat",
+      "zo_score": 19,
+      "health": "sick"
     },
     {
       "id": "scaledown/toolcall:free",
@@ -71,29 +135,8 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "zo_score": 16,
+      "zo_score": 12,
       "health": "sick"
-    },
-    {
-      "id": "~recursive/flint-latest:free",
-      "name": "Recursive: Flint Latest (free)",
-      "provider": "~recursive",
-      "context_window": 262144,
-      "max_output": 235929,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/~recursive/flint-latest:free",
-      "created": 1796252847,
-      "kind": "chat",
-      "zo_score": 0,
-      "health": "ok"
     },
     {
       "id": "recursive/flint-v1.1:free",
@@ -115,27 +158,6 @@
       "kind": "chat",
       "zo_score": 0,
       "health": "ok"
-    },
-    {
-      "id": "prime-intellect/intellect-4:free",
-      "name": "Prime Intellect: INTELLECT-4 (free)",
-      "provider": "Prime intellect",
-      "context_window": 1048576,
-      "max_output": 131072,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/prime-intellect/intellect-4:free",
-      "created": 1797646072,
-      "kind": "chat",
-      "zo_score": null,
-      "health": null
     },
     {
       "id": "google/lyria-4",
@@ -161,28 +183,6 @@
       "health": null
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "Particle ai",
-      "context_window": 1048576,
-      "max_output": 943718,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/particle-ai/particle-1:free",
-      "created": 1793207893,
-      "kind": "chat",
-      "zo_score": null,
-      "health": null
-    },
-    {
       "id": "~z-ai/glm-latest:free",
       "name": "Z.ai: GLM Latest (free)",
       "provider": "~z ai",
@@ -199,27 +199,6 @@
       "notes": "",
       "source": "https://openrouter.ai/~z-ai/glm-latest:free",
       "created": 1787151053,
-      "kind": "chat",
-      "zo_score": null,
-      "health": null
-    },
-    {
-      "id": "z-ai/glm-5.3:free",
-      "name": "Z.ai: GLM 5.3 (free)",
-      "provider": "Z ai",
-      "context_window": 1048576,
-      "max_output": 943718,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "notes": "",
-      "source": "https://openrouter.ai/z-ai/glm-5.3:free",
-      "created": 1787086655,
       "kind": "chat",
       "zo_score": null,
       "health": null
@@ -333,6 +312,27 @@
       "notes": "",
       "source": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
       "created": 1780551208,
+      "kind": "chat",
+      "zo_score": null,
+      "health": null
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "provider": "~recursive",
+      "context_window": 262144,
+      "max_output": 235929,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "notes": "",
+      "source": "https://openrouter.ai/~recursive/flint-latest:free",
+      "created": 1796252847,
       "kind": "chat",
       "zo_score": null,
       "health": null
