@@ -62,18 +62,18 @@ Cada modelo incluye:
 ## Modelos gratis (actualizados a diario)
 
 <!-- TABLE_START -->
-> Última actualización: **Fri, 01 Jan 2027 12:27:26 UTC** · 16 modelos de chat · ordenados por puntuación [ZeroOptimize](https://www.zerolimitai.com/leaderboard) y después por contexto · los límites son del proveedor, por cuenta
+> Última actualización: **Sat, 02 Jan 2027 11:14:43 UTC** · 16 modelos de chat · ordenados por puntuación [ZeroOptimize](https://www.zerolimitai.com/leaderboard) y después por contexto · los límites son del proveedor, por cuenta
 
 | # | Modelo | Proveedor | Contexto | Salida máx. | Modalidades | Límite de uso | Puntuación | Hoy | Fuente |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | **Z.ai: GLM 5.3 (free)** | Z ai | 1M | 944K | 💬 text | 20 RPM · 50 RPD | 100 | ✅ activo | [enlace](https://openrouter.ai/z-ai/glm-5.3:free) |
-| 2 | **Google: Gemma 4 26B A4B  (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 99 | ✅ activo | [enlace](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
-| 3 | **Google: Gemma 4 31B (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 75 | ✅ activo | [enlace](https://openrouter.ai/google/gemma-4-31b-it:free) |
-| 4 | **Prime Intellect: INTELLECT-4 (free)** | Prime intellect | 1M | 131K | 💬 text | 20 RPM · 50 RPD | 46 | ⚠️ degradado | [enlace](https://openrouter.ai/prime-intellect/intellect-4:free) |
-| 5 | **Particle AI: Particle-1 (free)** | Particle ai | 1M | 944K | 💬 text, 🖼️ vision | 20 RPM · 50 RPD | 19 | ⚠️ degradado | [enlace](https://openrouter.ai/particle-ai/particle-1:free) |
-| 6 | **ScaleDown: Toolcall (free)** | Scaledown | 1M | 900K | 💬 text | 20 RPM · 50 RPD | 12 | ⚠️ degradado | [enlace](https://openrouter.ai/scaledown/toolcall:free) |
-| 7 | **Recursive: Flint 1.1 (free)** | Recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 0 | ✅ activo | [enlace](https://openrouter.ai/recursive/flint-v1.1:free) |
-| 8 | **Z.ai: GLM Latest (free)** | ~z ai | 1M | 944K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/~z-ai/glm-latest:free) |
+| 1 | **Google: Gemma 4 26B A4B  (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 100 | ✅ activo | [enlace](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
+| 2 | **Z.ai: GLM 5.3 (free)** | Z ai | 1M | 944K | 💬 text | 20 RPM · 50 RPD | 80 | ✅ activo | [enlace](https://openrouter.ai/z-ai/glm-5.3:free) |
+| 3 | **Google: Gemma 4 31B (free)** | Google | 262K | 33K | 🖼️ vision, 💬 text, video | 20 RPM · 50 RPD | 73 | ✅ activo | [enlace](https://openrouter.ai/google/gemma-4-31b-it:free) |
+| 4 | **Recursive: Flint 1.1 (free)** | Recursive | 262K | 236K | 💬 text | 20 RPM · 50 RPD | 0 | ✅ activo | [enlace](https://openrouter.ai/recursive/flint-v1.1:free) |
+| 5 | **Prime Intellect: INTELLECT-4 (free)** | Prime intellect | 1M | 131K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/prime-intellect/intellect-4:free) |
+| 6 | **Particle AI: Particle-1 (free)** | Particle ai | 1M | 944K | 💬 text, 🖼️ vision | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/particle-ai/particle-1:free) |
+| 7 | **Z.ai: GLM Latest (free)** | ~z ai | 1M | 944K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/~z-ai/glm-latest:free) |
+| 8 | **ScaleDown: Toolcall (free)** | Scaledown | 1M | 900K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/scaledown/toolcall:free) |
 | 9 | **NVIDIA: Nemotron 3.5 Super VL (free)** | Nvidia | 1M | 131K | 💬 text, 🖼️ vision, video | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) |
 | 10 | **NVIDIA: Nemotron 3.5 Lightning (free)** | Nvidia | 1M | 66K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) |
 | 11 | **NVIDIA: Nemotron 3 Ultra (free)** | Nvidia | 1M | 66K | 💬 text | 20 RPM · 50 RPD | — | — | [enlace](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) |
